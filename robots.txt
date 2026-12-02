@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://EvanM0810.github.io/Portfolio/sitemap.xml
+Sitemap: https://evanm0810.fr/sitemap.xml
