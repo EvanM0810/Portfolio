@@ -3,7 +3,7 @@
 
   <!-- Page principale -->
   <url>
-    <loc>https://emorboeuf.github.io/Portfolio/</loc>
+    <loc>https://EvanM0810.github.io/Portfolio/</loc>
     <lastmod>2025-02-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -11,7 +11,7 @@
 
   <!-- Section À propos -->
   <url>
-    <loc>https://emorboeuf.github.io/Portfolio/#about</loc>
+    <loc>https://EvanM0810.github.io/Portfolio/#about</loc>
     <lastmod>2025-02-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -19,7 +19,7 @@
 
   <!-- Section Formation -->
   <url>
-    <loc>https://emorboeuf.github.io/Portfolio/#formation</loc>
+    <loc>https://EvanM0810.github.io/Portfolio/#formation</loc>
     <lastmod>2025-02-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
@@ -27,7 +27,7 @@
 
   <!-- Section Expériences -->
   <url>
-    <loc>https://emorboeuf.github.io/Portfolio/#experiences</loc>
+    <loc>https://EvanM0810.github.io/Portfolio/#experiences</loc>
     <lastmod>2025-02-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -35,7 +35,7 @@
 
   <!-- Section Contact -->
   <url>
-    <loc>https://emorboeuf.github.io/Portfolio/#contact</loc>
+    <loc>https://EvanM0810.github.io/Portfolio/#contact</loc>
     <lastmod>2025-02-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
